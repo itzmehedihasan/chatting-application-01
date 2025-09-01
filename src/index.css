@@ -1,0 +1,306 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+  /* regRight */
+.regRight .regRightText{
+  margin-top: 180px;
+  margin-left: 190px;
+  margin-bottom: 30px;
+  }
+.regRight .regRightText .regHeading {
+  font-family: Nunito, sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+  color: #11175D;
+}
+.regRight .regRightText .regPra {
+  font-family: Nunito, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #8c8a8a;
+  margin-top: 12px;
+}
+.regRight .regRightInput{
+  row-gap: 25px;
+  margin-left: 200.5px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  }
+.regRight .regRightInput .regRightIcon{
+  width: 52%;
+  display: flex;
+  justify-content: center;
+  translate: 10px;
+  column-gap: 15px;
+  cursor: pointer;
+  }
+.regRight .regRightInput .regRightIcon .phone, 
+.regRight .regRightInput .regRightIcon .google, 
+.regRight .regRightInput .regRightIcon .facebook {
+  transition: transform 0.3s ease-in-out;
+}
+.regRight .regRightInput .regRightIcon .phone:hover,
+.regRight .regRightInput .regRightIcon .google:hover,
+.regRight .regRightInput .regRightIcon .facebook:hover {
+  transform: scale(1.2);
+}
+.regRight .regRightInput #alert1{
+  position: absolute;
+  top: 21%;
+  left: 0;
+  width: 48%;
+  height: 15%;
+  display: flex;
+  justify-content: end;
+  border-width: 2px;
+}
+.regRight .regRightInput .textBox1{
+  position: absolute;
+  top: 20%;
+  left: -28%;
+  padding: 12px;
+  background-color: #d93025;
+  color: aliceblue;
+  border-radius: 3px;
+}
+.regRight .regRightInput .textBox1::before {
+  content: "";
+  position: absolute;
+  top: 7px; 
+  right: -10px; 
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 15px 0 15px 15px;
+  border-color: transparent transparent transparent #d93025;
+}
+.regRight .regRightInput #alert2{
+  position: absolute;
+  left: 0;
+  width: 48%;
+  height: 19%;
+  top: 50%;
+  width: 48%;
+  height: 15%;
+  display: flex;
+  justify-content: end;
+  border-width: 2px;
+}
+.regRight .regRightInput .textBox2{
+  position: absolute;
+  top: 51%;
+  left: -27%;
+  padding: 12px;
+  background-color: #d93025;
+  color: aliceblue;
+  border-radius: 3px;
+}
+.regRight .regRightInput .textBox2::before {
+  content: "";
+  position: absolute;
+  top: 7px; 
+  right: -10px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 15px 0 15px 15px;
+  border-color: transparent transparent transparent #d93025;
+}
+.regRight .regRightInput #alert3{
+  position: absolute;
+  top: 80%;
+  left: 0;
+  width: 48%;
+  height: 15%;
+  display: flex;
+  justify-content: end;
+  border-width: 2px;
+}
+.regRight .regRightInput .textBox3{
+  position: absolute;
+  bottom: 3%;
+  left: -28%;
+  padding: 12px;
+  background-color: #d93025;
+  color: aliceblue;
+  border-radius: 3px;
+}
+.regRight .regRightInput .textBox3::before {
+  content: "";
+  position: absolute;
+  top: 7px; 
+  right: -10px; 
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 15px 0 15px 15px;
+  border-color: transparent transparent transparent #d93025;
+}
+.regRight .regRightButton{
+  font-family: Nunito, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+  padding: 20px 140px;
+  background-color: #5F35F5;
+  border-radius: 86px;
+  margin: 40px 0 0 190px;
+  }
+.regRight .regRightButton:hover{
+  background-color: #03014C;
+  }
+.regRight a{
+  font-family: Open Sans;
+  font-size: 14px;
+  font-weight: 400;
+  color: #03014C;
+  text-decoration: none;
+  position: absolute;
+  left: 250px;
+  bottom: -90px;
+  }
+.regRight a span{
+  font-family: Open Sans;
+  font-size: 14px;
+  font-weight: 700;
+  color: #EA6C00;
+  }
+  /* regLeft or loginLeft*/
+.regLeft img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+  }
+
+/* --------------login---------- */
+.regRight .regRightInput-login{
+  row-gap: 25px;
+  margin-left: 200.5px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  }
+  
+.regRight .regRightButtonLogin{
+  font-family: Nunito, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+  padding: 20px 96px;
+  background-color: #5F35F5;
+  border-radius: 86px;
+  margin: 55px 0 0 190px;
+  }
+.regRight .regRightInput-login #alert2{
+  position: absolute;
+  top: 1%;
+  left: 0;
+  width: 48%;
+  height: 29%;
+  display: flex;
+  justify-content: end;
+  border-width: 2px;
+}
+.regRight .regRightInput-login .textBox2{
+  position: absolute;
+  top: 5%;
+  left: -27%;
+  padding: 12px;
+  background-color: #d93025;
+  color: aliceblue;
+  border-radius: 3px;
+}
+.regRight .regRightInput-login .textBox2::before {
+  content: "";
+  position: absolute;
+  top: 7px; 
+  right: -10px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 15px 0 15px 15px;
+  border-color: transparent transparent transparent #d93025;
+}
+.regRight .regRightInput-login #alert3{
+  position: absolute;
+  top: 59%;
+  left: 0;
+  width: 48%;
+  height: 30%;
+  display: flex;
+  justify-content: end;
+  border-width: 2px;
+} 
+.regRight .regRightInput-login .textBox3{
+  position: absolute;
+  top: 61%;
+  left: -27%;
+  padding: 12px;
+  background-color: #d93025;
+  color: aliceblue;
+  border-radius: 3px;
+}
+.regRight .regRightInput-login .textBox3::before {
+  content: "";
+  position: absolute;
+  top: 7px; 
+  right: -10px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 15px 0 15px 15px;
+  border-color: transparent transparent transparent #d93025;
+}
+.regRight .regRightInput-login #alert4{
+  position: absolute;
+  top: 59%;
+  left: 0;
+  width: 48%;
+  height: 30%;
+  display: flex;
+  justify-content: end;
+  border-width: 2px;
+} 
+.regRight .regRightInput-login .textBox4{
+  position: absolute;
+  top: 7%;
+  left: -27%;
+  padding: 12px;
+  background-color: #d93025;
+  color: aliceblue;
+  border-radius: 3px;
+}
+.regRight .regRightInput-login .textBox4::before {
+  content: "";
+  position: absolute;
+  top: 7px; 
+  right: -10px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 15px 0 15px 15px;
+  border-color: transparent transparent transparent #d93025;
+}
+.regRight .regRightInput-login .textBox5{
+  position: absolute;
+  top: 7%;
+  left: -27%;
+  padding: 12px;
+  background-color: #d93025;
+  color: aliceblue;
+  border-radius: 3px;
+}
+.regRight .regRightInput-login .textBox5::before {
+  content: "";
+  position: absolute;
+  top: 7px; 
+  right: -10px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 15px 0 15px 15px;
+  border-color: transparent transparent transparent #d93025;
+}
